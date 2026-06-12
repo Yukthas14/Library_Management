@@ -14,7 +14,7 @@ Implemented DocTypes based on the official Frappe tutorial:
 
 * Library Member
 * Library Transaction
-* Article (as demonstrated in the tutorial)
+* Book
 
 Learned how to:
 
@@ -99,20 +99,6 @@ Implemented the tutorial examples in the context of a Library Management system 
 * MariaDB
 * HTML/CSS
 * Git and GitHub
-
-## Learning Outcomes
-
-Through this project, I gained practical knowledge of:
-
-* Frappe application structure
-* Creating and customizing DocTypes
-* Working with different field types
-* Client-side scripting
-* Server-side scripting
-* Frappe ORM
-* Document lifecycle
-* Git version control
-* Using official Frappe documentation to build applications
 
 ## Installation
 
